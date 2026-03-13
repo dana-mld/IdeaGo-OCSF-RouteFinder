@@ -9,12 +9,6 @@ The purpose of the project was mainly the implementation of the server - client 
 - Clients can send messages to the server (requesting to see train routes available, etc)
 - Login for client, admin, employee, manager
 
-## Project Structure
-
-## Requirements
-
-- Java 17+ (or the version your project uses)
-
 ## How to Run
 
 1 Clone the repository
