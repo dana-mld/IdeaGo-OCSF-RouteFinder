@@ -11,7 +11,7 @@ The purpose of the project was mainly the implementation of the server - client 
 
 ## How to Run
 
-1 Clone the repository
-2 Run the server
-3 Run the client 
+1. Clone the repository
+2. Run the server
+3. Run the client 
 
